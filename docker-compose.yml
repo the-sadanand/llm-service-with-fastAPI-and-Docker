@@ -1,0 +1,15 @@
+version: "3.9"
+
+services:
+  llm-api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      MODEL_NAME: distilgpt2
+    secrets:
+      - api_key
+
+secrets:
+  api_key:
+    file: ./secrets/api_key.txt

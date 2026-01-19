@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Tests (not needed in runtime image)
+tests/
+.pytest_cache/
+
+# Git
+.git
+.gitignore
+
+# Secrets (mounted at runtime)
+secrets/
+
+# Docs / misc
+README.md
+
+# Local files
+.env
+.env.*
+.vscode/
+.idea/
